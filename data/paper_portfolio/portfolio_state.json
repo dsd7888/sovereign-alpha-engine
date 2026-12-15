@@ -6,25 +6,25 @@
     "LUPIN.NS": {
       "qty": 1,
       "avg_cost": 2071.3408,
-      "last_price": 2124.0,
+      "last_price": 2115.0,
       "entry_date": "20260820"
     },
     "COALINDIA.NS": {
       "qty": 1,
       "avg_cost": 416.2649,
-      "last_price": 385.8999938964844,
+      "last_price": 387.75,
       "entry_date": "20260820"
     },
     "HEROMOTOCO.NS": {
       "qty": 1,
       "avg_cost": 5320.125,
-      "last_price": 5409.0,
+      "last_price": 5257.5,
       "entry_date": "20260820"
     },
     "INDUSTOWER.NS": {
       "qty": 1,
       "avg_cost": 381.2228,
-      "last_price": 374.0,
+      "last_price": 377.3999938964844,
       "entry_date": "20260820"
     },
     "CHENNPETRO.NS": {
@@ -42,7 +42,7 @@
     "NATCOPHARM.NS": {
       "qty": 1,
       "avg_cost": 820.7332,
-      "last_price": 812.5,
+      "last_price": 845.9000244140625,
       "entry_date": "20260820"
     },
     "COLPAL.NS": {
@@ -66,13 +66,13 @@
     "PETRONET.NS": {
       "qty": 1,
       "avg_cost": 286.2654,
-      "last_price": 345.5,
+      "last_price": 347.95001220703125,
       "entry_date": "20260902"
     },
     "ZFCVINDIA.NS": {
       "qty": 1,
       "avg_cost": 2326.47,
-      "last_price": 2071.300048828125,
+      "last_price": 2069.5,
       "entry_date": "20260916"
     },
     "ESCORTS.NS": {
@@ -84,13 +84,13 @@
     "EICHERMOT.NS": {
       "qty": 1,
       "avg_cost": 7051.0,
-      "last_price": 8252.0,
+      "last_price": 8328.0,
       "entry_date": "20261008"
     },
     "GLENMARK.NS": {
       "qty": 1,
       "avg_cost": 2327.85,
-      "last_price": 2990.0,
+      "last_price": 2953.89990234375,
       "entry_date": "20261002"
     },
     "APLAPOLLO.NS": {
@@ -2847,7 +2847,8 @@
     "20261208": 91595.04,
     "20261209": 91625.94,
     "20261210": 91815.34,
-    "20261211": 91730.24
+    "20261211": 91730.24,
+    "20261215": 91648.94
   },
-  "last_updated": "20261211"
+  "last_updated": "20261215"
 }
