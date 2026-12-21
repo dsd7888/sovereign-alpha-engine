@@ -1,30 +1,30 @@
 {
   "initial_capital": 100000.0,
-  "cash": 68966.03539637032,
+  "cash": 10603.200427801086,
   "peak_value": 100068.63191213323,
   "holdings": {
     "LUPIN.NS": {
-      "qty": 1,
-      "avg_cost": 2071.3408,
-      "last_price": 2202.10009765625,
+      "qty": 8,
+      "avg_cost": 2258.2926,
+      "last_price": 2285.0,
       "entry_date": "20260820"
     },
     "COALINDIA.NS": {
-      "qty": 1,
-      "avg_cost": 416.2649,
-      "last_price": 387.29998779296875,
+      "qty": 10,
+      "avg_cost": 390.9615,
+      "last_price": 388.1499938964844,
       "entry_date": "20260820"
     },
     "HEROMOTOCO.NS": {
       "qty": 1,
       "avg_cost": 5320.125,
-      "last_price": 5253.0,
+      "last_price": 5338.0,
       "entry_date": "20260820"
     },
     "INDUSTOWER.NS": {
-      "qty": 1,
-      "avg_cost": 381.2228,
-      "last_price": 375.8999938964844,
+      "qty": 9,
+      "avg_cost": 370.0914,
+      "last_price": 368.70001220703125,
       "entry_date": "20260820"
     },
     "CHENNPETRO.NS": {
@@ -40,9 +40,9 @@
       "entry_date": "20260820"
     },
     "NATCOPHARM.NS": {
-      "qty": 1,
-      "avg_cost": 820.7332,
-      "last_price": 835.25,
+      "qty": 3,
+      "avg_cost": 861.3444,
+      "last_price": 881.6500244140625,
       "entry_date": "20260820"
     },
     "COLPAL.NS": {
@@ -52,27 +52,27 @@
       "entry_date": "20260930"
     },
     "ITC.NS": {
-      "qty": 0,
-      "avg_cost": 264.8164,
-      "last_price": 262.75,
-      "entry_date": "20260820"
+      "qty": 83,
+      "avg_cost": 305.0,
+      "last_price": 305.0,
+      "entry_date": "20261222"
     },
     "CIEINDIA.NS": {
-      "qty": 0,
-      "avg_cost": 378.0,
-      "last_price": 378.70001220703125,
-      "entry_date": "20261007"
+      "qty": 30,
+      "avg_cost": 392.79998779296875,
+      "last_price": 392.79998779296875,
+      "entry_date": "20261222"
     },
     "PETRONET.NS": {
       "qty": 1,
       "avg_cost": 286.2654,
-      "last_price": 335.5,
+      "last_price": 340.04998779296875,
       "entry_date": "20260902"
     },
     "ZFCVINDIA.NS": {
-      "qty": 1,
+      "qty": 0,
       "avg_cost": 2326.47,
-      "last_price": 2020.4000244140625,
+      "last_price": 2042.800048828125,
       "entry_date": "20260916"
     },
     "ESCORTS.NS": {
@@ -82,15 +82,15 @@
       "entry_date": "20261002"
     },
     "EICHERMOT.NS": {
-      "qty": 1,
+      "qty": 0,
       "avg_cost": 7051.0,
-      "last_price": 8356.0,
+      "last_price": 8411.0,
       "entry_date": "20261008"
     },
     "GLENMARK.NS": {
-      "qty": 1,
+      "qty": 0,
       "avg_cost": 2327.85,
-      "last_price": 3291.0,
+      "last_price": 3246.5,
       "entry_date": "20261002"
     },
     "APLAPOLLO.NS": {
@@ -98,6 +98,12 @@
       "avg_cost": 2135.0,
       "last_price": 1670.0,
       "entry_date": "20261009"
+    },
+    "CCL.NS": {
+      "qty": 11,
+      "avg_cost": 953.1500244140625,
+      "last_price": 953.1500244140625,
+      "entry_date": "20261222"
     }
   },
   "trade_log": [
@@ -2780,6 +2786,189 @@
       "total_cost": 31.23,
       "realised_pnl": -496.23,
       "cash_after": 68966.04
+    },
+    {
+      "date": "20261222",
+      "ticker": "ZFCVINDIA.NS",
+      "action": "SELL",
+      "qty": 1,
+      "price": 2042.800048828125,
+      "value": 2042.800048828125,
+      "cost_breakdown": {
+        "brokerage": 5.0,
+        "stt": 2.042800048828125,
+        "exchange_tc": 0.06067116145019531,
+        "sebi_charge": 0.00020428000488281249,
+        "dp_charge": 20.0,
+        "gst": 4.5109575794619134
+      },
+      "total_cost": 31.61,
+      "realised_pnl": -315.28,
+      "cash_after": 70977.22
+    },
+    {
+      "date": "20261222",
+      "ticker": "EICHERMOT.NS",
+      "action": "SELL",
+      "qty": 1,
+      "price": 8411.0,
+      "value": 8411.0,
+      "cost_breakdown": {
+        "brokerage": 8.411,
+        "stt": 8.411,
+        "exchange_tc": 0.2498067,
+        "sebi_charge": 0.0008411,
+        "dp_charge": 20.0,
+        "gst": 5.159096604
+      },
+      "total_cost": 42.23,
+      "realised_pnl": 1317.77,
+      "cash_after": 79345.99
+    },
+    {
+      "date": "20261222",
+      "ticker": "GLENMARK.NS",
+      "action": "SELL",
+      "qty": 1,
+      "price": 3246.5,
+      "value": 3246.5,
+      "cost_breakdown": {
+        "brokerage": 5.0,
+        "stt": 3.2465,
+        "exchange_tc": 0.09642105,
+        "sebi_charge": 0.00032465,
+        "dp_charge": 20.0,
+        "gst": 4.517414226
+      },
+      "total_cost": 32.86,
+      "realised_pnl": 885.79,
+      "cash_after": 82559.63
+    },
+    {
+      "date": "20261222",
+      "ticker": "COALINDIA.NS",
+      "action": "BUY",
+      "qty": 9,
+      "price": 388.1499938964844,
+      "value": 3493.3499450683594,
+      "cost_breakdown": {
+        "brokerage": 5.0,
+        "stt": 3.4933499450683594,
+        "exchange_tc": 0.10375249336853028,
+        "sebi_charge": 0.0003493349945068359,
+        "stamp_duty": 0.5240024917602538,
+        "gst": 0.9187383291053466
+      },
+      "total_cost": 10.04,
+      "cash_after": 79056.24
+    },
+    {
+      "date": "20261222",
+      "ticker": "LUPIN.NS",
+      "action": "BUY",
+      "qty": 7,
+      "price": 2285.0,
+      "value": 15995.0,
+      "cost_breakdown": {
+        "brokerage": 15.995000000000001,
+        "stt": 15.995000000000001,
+        "exchange_tc": 0.4750515,
+        "sebi_charge": 0.0015995,
+        "stamp_duty": 2.39925,
+        "gst": 2.9648971800000004
+      },
+      "total_cost": 37.83,
+      "cash_after": 63023.41
+    },
+    {
+      "date": "20261222",
+      "ticker": "INDUSTOWER.NS",
+      "action": "BUY",
+      "qty": 8,
+      "price": 368.70001220703125,
+      "value": 2949.60009765625,
+      "cost_breakdown": {
+        "brokerage": 5.0,
+        "stt": 2.94960009765625,
+        "exchange_tc": 0.08760312290039063,
+        "sebi_charge": 0.000294960009765625,
+        "stamp_duty": 0.44244001464843746,
+        "gst": 0.915821654923828
+      },
+      "total_cost": 9.4,
+      "cash_after": 60064.41
+    },
+    {
+      "date": "20261222",
+      "ticker": "NATCOPHARM.NS",
+      "action": "BUY",
+      "qty": 2,
+      "price": 881.6500244140625,
+      "value": 1763.300048828125,
+      "cost_breakdown": {
+        "brokerage": 5.0,
+        "stt": 1.763300048828125,
+        "exchange_tc": 0.05237001145019531,
+        "sebi_charge": 0.00017633000488281248,
+        "stamp_duty": 0.2644950073242187,
+        "gst": 0.909458341461914
+      },
+      "total_cost": 7.99,
+      "cash_after": 58293.12
+    },
+    {
+      "date": "20261222",
+      "ticker": "CCL.NS",
+      "action": "BUY",
+      "qty": 11,
+      "price": 953.1500244140625,
+      "value": 10484.650268554688,
+      "cost_breakdown": {
+        "brokerage": 10.484650268554688,
+        "stt": 10.484650268554688,
+        "exchange_tc": 0.3113941129760742,
+        "sebi_charge": 0.0010484650268554687,
+        "stamp_duty": 1.572697540283203,
+        "gst": 1.9434767123803711
+      },
+      "total_cost": 24.8,
+      "cash_after": 47783.67
+    },
+    {
+      "date": "20261222",
+      "ticker": "CIEINDIA.NS",
+      "action": "BUY",
+      "qty": 30,
+      "price": 392.79998779296875,
+      "value": 11783.999633789062,
+      "cost_breakdown": {
+        "brokerage": 11.783999633789064,
+        "stt": 11.783999633789064,
+        "exchange_tc": 0.34998478912353514,
+        "sebi_charge": 0.0011783999633789063,
+        "stamp_duty": 1.7675999450683593,
+        "gst": 2.184329308117676
+      },
+      "total_cost": 27.87,
+      "cash_after": 35971.8
+    },
+    {
+      "date": "20261222",
+      "ticker": "ITC.NS",
+      "action": "BUY",
+      "qty": 83,
+      "price": 305.0,
+      "value": 25315.0,
+      "cost_breakdown": {
+        "brokerage": 20.0,
+        "stt": 25.315,
+        "exchange_tc": 0.7518555,
+        "sebi_charge": 0.0025315,
+        "stamp_duty": 3.7972499999999996,
+        "gst": 3.73578966
+      },
+      "total_cost": 53.6,
+      "cash_after": 10603.2
     }
   ],
   "daily_nav": {
@@ -2851,7 +3040,8 @@
     "20261215": 91648.94,
     "20261216": 91955.19,
     "20261217": 91944.04,
-    "20261218": 92022.49
+    "20261218": 92022.49,
+    "20261222": 91989.65
   },
-  "last_updated": "20261218"
+  "last_updated": "20261222"
 }
