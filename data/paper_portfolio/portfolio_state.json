@@ -1,30 +1,30 @@
 {
   "initial_capital": 100000.0,
-  "cash": 10603.200427801086,
+  "cash": 46206.87814501886,
   "peak_value": 100068.63191213323,
   "holdings": {
     "LUPIN.NS": {
-      "qty": 8,
+      "qty": 4,
       "avg_cost": 2258.2926,
-      "last_price": 2285.0,
+      "last_price": 2168.699951171875,
       "entry_date": "20260820"
     },
     "COALINDIA.NS": {
-      "qty": 10,
+      "qty": 5,
       "avg_cost": 390.9615,
-      "last_price": 388.1499938964844,
+      "last_price": 386.8999938964844,
       "entry_date": "20260820"
     },
     "HEROMOTOCO.NS": {
       "qty": 1,
       "avg_cost": 5320.125,
-      "last_price": 5338.0,
+      "last_price": 5314.0,
       "entry_date": "20260820"
     },
     "INDUSTOWER.NS": {
-      "qty": 9,
+      "qty": 5,
       "avg_cost": 370.0914,
-      "last_price": 368.70001220703125,
+      "last_price": 371.79998779296875,
       "entry_date": "20260820"
     },
     "CHENNPETRO.NS": {
@@ -40,9 +40,9 @@
       "entry_date": "20260820"
     },
     "NATCOPHARM.NS": {
-      "qty": 3,
+      "qty": 2,
       "avg_cost": 861.3444,
-      "last_price": 881.6500244140625,
+      "last_price": 853.75,
       "entry_date": "20260820"
     },
     "COLPAL.NS": {
@@ -52,21 +52,21 @@
       "entry_date": "20260930"
     },
     "ITC.NS": {
-      "qty": 83,
+      "qty": 42,
       "avg_cost": 305.0,
-      "last_price": 305.0,
+      "last_price": 301.0,
       "entry_date": "20261222"
     },
     "CIEINDIA.NS": {
-      "qty": 30,
+      "qty": 15,
       "avg_cost": 392.79998779296875,
-      "last_price": 392.79998779296875,
+      "last_price": 387.04998779296875,
       "entry_date": "20261222"
     },
     "PETRONET.NS": {
       "qty": 1,
       "avg_cost": 286.2654,
-      "last_price": 340.04998779296875,
+      "last_price": 332.5,
       "entry_date": "20260902"
     },
     "ZFCVINDIA.NS": {
@@ -100,9 +100,9 @@
       "entry_date": "20261009"
     },
     "CCL.NS": {
-      "qty": 11,
+      "qty": 6,
       "avg_cost": 953.1500244140625,
-      "last_price": 953.1500244140625,
+      "last_price": 952.8499755859375,
       "entry_date": "20261222"
     }
   },
@@ -2969,6 +2969,139 @@
       },
       "total_cost": 53.6,
       "cash_after": 10603.2
+    },
+    {
+      "date": "20261223",
+      "ticker": "LUPIN.NS",
+      "action": "SELL",
+      "qty": 4,
+      "price": 2168.699951171875,
+      "value": 8674.7998046875,
+      "cost_breakdown": {
+        "brokerage": 8.6747998046875,
+        "stt": 8.6747998046875,
+        "exchange_tc": 0.25764155419921875,
+        "sebi_charge": 0.0008674799804687499,
+        "dp_charge": 20.0,
+        "gst": 5.207995590996094
+      },
+      "total_cost": 42.82,
+      "realised_pnl": -401.19,
+      "cash_after": 19235.18
+    },
+    {
+      "date": "20261223",
+      "ticker": "COALINDIA.NS",
+      "action": "SELL",
+      "qty": 5,
+      "price": 386.8999938964844,
+      "value": 1934.4999694824219,
+      "cost_breakdown": {
+        "brokerage": 5.0,
+        "stt": 1.9344999694824219,
+        "exchange_tc": 0.05745464909362793,
+        "sebi_charge": 0.0001934499969482422,
+        "dp_charge": 20.0,
+        "gst": 4.510376657836304
+      },
+      "total_cost": 31.5,
+      "realised_pnl": -51.81,
+      "cash_after": 21138.18
+    },
+    {
+      "date": "20261223",
+      "ticker": "INDUSTOWER.NS",
+      "action": "SELL",
+      "qty": 4,
+      "price": 371.79998779296875,
+      "value": 1487.199951171875,
+      "cost_breakdown": {
+        "brokerage": 5.0,
+        "stt": 1.487199951171875,
+        "exchange_tc": 0.04416983854980469,
+        "sebi_charge": 0.0001487199951171875,
+        "dp_charge": 20.0,
+        "gst": 4.507977340538086
+      },
+      "total_cost": 31.04,
+      "realised_pnl": -24.21,
+      "cash_after": 22594.34
+    },
+    {
+      "date": "20261223",
+      "ticker": "NATCOPHARM.NS",
+      "action": "SELL",
+      "qty": 1,
+      "price": 853.75,
+      "value": 853.75,
+      "cost_breakdown": {
+        "brokerage": 5.0,
+        "stt": 0.85375,
+        "exchange_tc": 0.025356375,
+        "sebi_charge": 8.5375e-05,
+        "dp_charge": 20.0,
+        "gst": 4.504579515
+      },
+      "total_cost": 30.38,
+      "realised_pnl": -37.98,
+      "cash_after": 23417.71
+    },
+    {
+      "date": "20261223",
+      "ticker": "ITC.NS",
+      "action": "SELL",
+      "qty": 41,
+      "price": 301.0,
+      "value": 12341.0,
+      "cost_breakdown": {
+        "brokerage": 12.341000000000001,
+        "stt": 12.341000000000001,
+        "exchange_tc": 0.3665277,
+        "sebi_charge": 0.0012341,
+        "dp_charge": 20.0,
+        "gst": 5.887577124000001
+      },
+      "total_cost": 50.94,
+      "realised_pnl": -214.94,
+      "cash_after": 35707.77
+    },
+    {
+      "date": "20261223",
+      "ticker": "CIEINDIA.NS",
+      "action": "SELL",
+      "qty": 15,
+      "price": 387.04998779296875,
+      "value": 5805.749816894531,
+      "cost_breakdown": {
+        "brokerage": 5.805749816894531,
+        "stt": 5.805749816894531,
+        "exchange_tc": 0.1724307695617676,
+        "sebi_charge": 0.0005805749816894531,
+        "dp_charge": 20.0,
+        "gst": 4.676177009058837
+      },
+      "total_cost": 36.46,
+      "realised_pnl": -122.71,
+      "cash_after": 41477.06
+    },
+    {
+      "date": "20261223",
+      "ticker": "CCL.NS",
+      "action": "SELL",
+      "qty": 5,
+      "price": 952.8499755859375,
+      "value": 4764.2498779296875,
+      "cost_breakdown": {
+        "brokerage": 5.0,
+        "stt": 4.764249877929688,
+        "exchange_tc": 0.1414982213745117,
+        "sebi_charge": 0.0004764249877929687,
+        "dp_charge": 20.0,
+        "gst": 4.525555436345215
+      },
+      "total_cost": 34.43,
+      "realised_pnl": -35.93,
+      "cash_after": 46206.88
     }
   ],
   "daily_nav": {
@@ -3041,7 +3174,8 @@
     "20261216": 91955.19,
     "20261217": 91944.04,
     "20261218": 92022.49,
-    "20261222": 91989.65
+    "20261222": 91989.65,
+    "20261223": 90194.03
   },
-  "last_updated": "20261222"
+  "last_updated": "20261223"
 }
