@@ -1,30 +1,30 @@
 {
   "initial_capital": 100000.0,
-  "cash": 46206.87814501886,
+  "cash": 64395.383747698346,
   "peak_value": 100068.63191213323,
   "holdings": {
     "LUPIN.NS": {
-      "qty": 4,
+      "qty": 2,
       "avg_cost": 2258.2926,
-      "last_price": 2168.699951171875,
+      "last_price": 2145.0,
       "entry_date": "20260820"
     },
     "COALINDIA.NS": {
-      "qty": 5,
+      "qty": 3,
       "avg_cost": 390.9615,
-      "last_price": 386.8999938964844,
+      "last_price": 388.3500061035156,
       "entry_date": "20260820"
     },
     "HEROMOTOCO.NS": {
       "qty": 1,
       "avg_cost": 5320.125,
-      "last_price": 5314.0,
+      "last_price": 5276.5,
       "entry_date": "20260820"
     },
     "INDUSTOWER.NS": {
-      "qty": 5,
+      "qty": 3,
       "avg_cost": 370.0914,
-      "last_price": 371.79998779296875,
+      "last_price": 364.6499938964844,
       "entry_date": "20260820"
     },
     "CHENNPETRO.NS": {
@@ -40,9 +40,9 @@
       "entry_date": "20260820"
     },
     "NATCOPHARM.NS": {
-      "qty": 2,
+      "qty": 1,
       "avg_cost": 861.3444,
-      "last_price": 853.75,
+      "last_price": 841.25,
       "entry_date": "20260820"
     },
     "COLPAL.NS": {
@@ -52,21 +52,21 @@
       "entry_date": "20260930"
     },
     "ITC.NS": {
-      "qty": 42,
+      "qty": 21,
       "avg_cost": 305.0,
-      "last_price": 301.0,
+      "last_price": 301.8999938964844,
       "entry_date": "20261222"
     },
     "CIEINDIA.NS": {
-      "qty": 15,
+      "qty": 8,
       "avg_cost": 392.79998779296875,
-      "last_price": 387.04998779296875,
+      "last_price": 376.1499938964844,
       "entry_date": "20261222"
     },
     "PETRONET.NS": {
       "qty": 1,
       "avg_cost": 286.2654,
-      "last_price": 332.5,
+      "last_price": 337.5,
       "entry_date": "20260902"
     },
     "ZFCVINDIA.NS": {
@@ -100,9 +100,9 @@
       "entry_date": "20261009"
     },
     "CCL.NS": {
-      "qty": 6,
+      "qty": 3,
       "avg_cost": 953.1500244140625,
-      "last_price": 952.8499755859375,
+      "last_price": 935.1500244140625,
       "entry_date": "20261222"
     }
   },
@@ -3102,6 +3102,139 @@
       "total_cost": 34.43,
       "realised_pnl": -35.93,
       "cash_after": 46206.88
+    },
+    {
+      "date": "20261224",
+      "ticker": "LUPIN.NS",
+      "action": "SELL",
+      "qty": 2,
+      "price": 2145.0,
+      "value": 4290.0,
+      "cost_breakdown": {
+        "brokerage": 5.0,
+        "stt": 4.29,
+        "exchange_tc": 0.127413,
+        "sebi_charge": 0.00042899999999999997,
+        "dp_charge": 20.0,
+        "gst": 4.52301156
+      },
+      "total_cost": 33.94,
+      "realised_pnl": -260.53,
+      "cash_after": 50462.94
+    },
+    {
+      "date": "20261224",
+      "ticker": "COALINDIA.NS",
+      "action": "SELL",
+      "qty": 2,
+      "price": 388.3500061035156,
+      "value": 776.7000122070312,
+      "cost_breakdown": {
+        "brokerage": 5.0,
+        "stt": 0.7767000122070312,
+        "exchange_tc": 0.023067990362548828,
+        "sebi_charge": 7.767000122070312e-05,
+        "dp_charge": 20.0,
+        "gst": 4.504166218865478
+      },
+      "total_cost": 30.3,
+      "realised_pnl": -35.53,
+      "cash_after": 51209.33
+    },
+    {
+      "date": "20261224",
+      "ticker": "INDUSTOWER.NS",
+      "action": "SELL",
+      "qty": 2,
+      "price": 364.6499938964844,
+      "value": 729.2999877929688,
+      "cost_breakdown": {
+        "brokerage": 5.0,
+        "stt": 0.7292999877929688,
+        "exchange_tc": 0.02166020963745117,
+        "sebi_charge": 7.292999877929688e-05,
+        "dp_charge": 20.0,
+        "gst": 4.503911965134522
+      },
+      "total_cost": 30.25,
+      "realised_pnl": -41.14,
+      "cash_after": 51908.38
+    },
+    {
+      "date": "20261224",
+      "ticker": "NATCOPHARM.NS",
+      "action": "SELL",
+      "qty": 1,
+      "price": 841.25,
+      "value": 841.25,
+      "cost_breakdown": {
+        "brokerage": 5.0,
+        "stt": 0.84125,
+        "exchange_tc": 0.024985125,
+        "sebi_charge": 8.4125e-05,
+        "dp_charge": 20.0,
+        "gst": 4.504512465
+      },
+      "total_cost": 30.37,
+      "realised_pnl": -50.47,
+      "cash_after": 52719.26
+    },
+    {
+      "date": "20261224",
+      "ticker": "ITC.NS",
+      "action": "SELL",
+      "qty": 21,
+      "price": 301.8999938964844,
+      "value": 6339.899871826172,
+      "cost_breakdown": {
+        "brokerage": 6.339899871826172,
+        "stt": 6.339899871826172,
+        "exchange_tc": 0.18829502619323732,
+        "sebi_charge": 0.0006339899871826172,
+        "dp_charge": 20.0,
+        "gst": 4.775189199841186
+      },
+      "total_cost": 37.64,
+      "realised_pnl": -102.74,
+      "cash_after": 59021.51
+    },
+    {
+      "date": "20261224",
+      "ticker": "CIEINDIA.NS",
+      "action": "SELL",
+      "qty": 7,
+      "price": 376.1499938964844,
+      "value": 2633.0499572753906,
+      "cost_breakdown": {
+        "brokerage": 5.0,
+        "stt": 2.6330499572753907,
+        "exchange_tc": 0.0782015837310791,
+        "sebi_charge": 0.00026330499572753906,
+        "dp_charge": 20.0,
+        "gst": 4.514123679970825
+      },
+      "total_cost": 32.23,
+      "realised_pnl": -148.78,
+      "cash_after": 61622.34
+    },
+    {
+      "date": "20261224",
+      "ticker": "CCL.NS",
+      "action": "SELL",
+      "qty": 3,
+      "price": 935.1500244140625,
+      "value": 2805.4500732421875,
+      "cost_breakdown": {
+        "brokerage": 5.0,
+        "stt": 2.8054500732421874,
+        "exchange_tc": 0.08332186717529297,
+        "sebi_charge": 0.00028054500732421875,
+        "dp_charge": 20.0,
+        "gst": 4.515048434192871
+      },
+      "total_cost": 32.4,
+      "realised_pnl": -86.4,
+      "cash_after": 64395.38
     }
   ],
   "daily_nav": {
@@ -3175,7 +3308,8 @@
     "20261217": 91944.04,
     "20261218": 92022.49,
     "20261222": 91989.65,
-    "20261223": 90194.03
+    "20261223": 90194.03,
+    "20261224": 89554.18
   },
-  "last_updated": "20261223"
+  "last_updated": "20261224"
 }
