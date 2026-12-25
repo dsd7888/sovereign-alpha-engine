@@ -1,30 +1,30 @@
 {
   "initial_capital": 100000.0,
-  "cash": 72616.08179992354,
+  "cash": 76391.26700017252,
   "peak_value": 100068.63191213323,
   "holdings": {
     "LUPIN.NS": {
       "qty": 1,
       "avg_cost": 2258.2926,
-      "last_price": 2153.300048828125,
+      "last_price": 2122.800048828125,
       "entry_date": "20260820"
     },
     "COALINDIA.NS": {
-      "qty": 2,
+      "qty": 1,
       "avg_cost": 390.9615,
-      "last_price": 382.3999938964844,
+      "last_price": 383.0,
       "entry_date": "20260820"
     },
     "HEROMOTOCO.NS": {
       "qty": 1,
       "avg_cost": 5320.125,
-      "last_price": 5250.0,
+      "last_price": 5230.0,
       "entry_date": "20260820"
     },
     "INDUSTOWER.NS": {
-      "qty": 2,
+      "qty": 1,
       "avg_cost": 370.0914,
-      "last_price": 371.0,
+      "last_price": 362.1499938964844,
       "entry_date": "20260820"
     },
     "CHENNPETRO.NS": {
@@ -42,7 +42,7 @@
     "NATCOPHARM.NS": {
       "qty": 1,
       "avg_cost": 861.3444,
-      "last_price": 861.0999755859375,
+      "last_price": 863.25,
       "entry_date": "20260820"
     },
     "COLPAL.NS": {
@@ -52,21 +52,21 @@
       "entry_date": "20260930"
     },
     "ITC.NS": {
-      "qty": 11,
+      "qty": 6,
       "avg_cost": 305.0,
-      "last_price": 303.8999938964844,
+      "last_price": 296.5,
       "entry_date": "20261222"
     },
     "CIEINDIA.NS": {
-      "qty": 4,
+      "qty": 2,
       "avg_cost": 392.79998779296875,
-      "last_price": 378.70001220703125,
+      "last_price": 383.6000061035156,
       "entry_date": "20261222"
     },
     "PETRONET.NS": {
       "qty": 1,
       "avg_cost": 286.2654,
-      "last_price": 339.3500061035156,
+      "last_price": 339.8999938964844,
       "entry_date": "20260902"
     },
     "ZFCVINDIA.NS": {
@@ -100,9 +100,9 @@
       "entry_date": "20261009"
     },
     "CCL.NS": {
-      "qty": 2,
+      "qty": 1,
       "avg_cost": 953.1500244140625,
-      "last_price": 945.9000244140625,
+      "last_price": 931.9000244140625,
       "entry_date": "20261222"
     }
   },
@@ -3349,6 +3349,101 @@
       "total_cost": 30.48,
       "realised_pnl": -37.73,
       "cash_after": 72616.08
+    },
+    {
+      "date": "20261226",
+      "ticker": "COALINDIA.NS",
+      "action": "SELL",
+      "qty": 1,
+      "price": 383.0,
+      "value": 383.0,
+      "cost_breakdown": {
+        "brokerage": 5.0,
+        "stt": 0.383,
+        "exchange_tc": 0.0113751,
+        "sebi_charge": 3.8299999999999996e-05,
+        "dp_charge": 20.0,
+        "gst": 4.502054412000001
+      },
+      "total_cost": 29.9,
+      "realised_pnl": -37.86,
+      "cash_after": 72969.19
+    },
+    {
+      "date": "20261226",
+      "ticker": "INDUSTOWER.NS",
+      "action": "SELL",
+      "qty": 1,
+      "price": 362.1499938964844,
+      "value": 362.1499938964844,
+      "cost_breakdown": {
+        "brokerage": 5.0,
+        "stt": 0.3621499938964844,
+        "exchange_tc": 0.010755854818725586,
+        "sebi_charge": 3.621499938964844e-05,
+        "dp_charge": 20.0,
+        "gst": 4.501942572567261
+      },
+      "total_cost": 29.87,
+      "realised_pnl": -37.82,
+      "cash_after": 73301.46
+    },
+    {
+      "date": "20261226",
+      "ticker": "ITC.NS",
+      "action": "SELL",
+      "qty": 5,
+      "price": 296.5,
+      "value": 1482.5,
+      "cost_breakdown": {
+        "brokerage": 5.0,
+        "stt": 1.4825,
+        "exchange_tc": 0.04403025,
+        "sebi_charge": 0.00014825,
+        "dp_charge": 20.0,
+        "gst": 4.50795213
+      },
+      "total_cost": 31.03,
+      "realised_pnl": -73.53,
+      "cash_after": 74752.93
+    },
+    {
+      "date": "20261226",
+      "ticker": "CIEINDIA.NS",
+      "action": "SELL",
+      "qty": 2,
+      "price": 383.6000061035156,
+      "value": 767.2000122070312,
+      "cost_breakdown": {
+        "brokerage": 5.0,
+        "stt": 0.7672000122070313,
+        "exchange_tc": 0.02278584036254883,
+        "sebi_charge": 7.672000122070311e-05,
+        "dp_charge": 20.0,
+        "gst": 4.504115260865478
+      },
+      "total_cost": 30.29,
+      "realised_pnl": -48.69,
+      "cash_after": 75489.83
+    },
+    {
+      "date": "20261226",
+      "ticker": "CCL.NS",
+      "action": "SELL",
+      "qty": 1,
+      "price": 931.9000244140625,
+      "value": 931.9000244140625,
+      "cost_breakdown": {
+        "brokerage": 5.0,
+        "stt": 0.9319000244140625,
+        "exchange_tc": 0.027677430725097655,
+        "sebi_charge": 9.319000244140624e-05,
+        "dp_charge": 20.0,
+        "gst": 4.5049987117309565
+      },
+      "total_cost": 30.46,
+      "realised_pnl": -51.71,
+      "cash_after": 76391.27
     }
   ],
   "daily_nav": {
@@ -3424,7 +3519,8 @@
     "20261222": 91989.65,
     "20261223": 90194.03,
     "20261224": 89554.18,
-    "20261225": 89476.13
+    "20261225": 89476.13,
+    "20261226": 89170.47
   },
-  "last_updated": "20261225"
+  "last_updated": "20261226"
 }
