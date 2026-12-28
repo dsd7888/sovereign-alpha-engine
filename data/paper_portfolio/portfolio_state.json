@@ -1,6 +1,6 @@
 {
   "initial_capital": 100000.0,
-  "cash": 76391.26700017252,
+  "cash": 77604.04913898131,
   "peak_value": 100068.63191213323,
   "holdings": {
     "LUPIN.NS": {
@@ -52,13 +52,13 @@
       "entry_date": "20260930"
     },
     "ITC.NS": {
-      "qty": 6,
+      "qty": 3,
       "avg_cost": 305.0,
       "last_price": 296.5,
       "entry_date": "20261222"
     },
     "CIEINDIA.NS": {
-      "qty": 2,
+      "qty": 1,
       "avg_cost": 392.79998779296875,
       "last_price": 383.6000061035156,
       "entry_date": "20261222"
@@ -3444,6 +3444,44 @@
       "total_cost": 30.46,
       "realised_pnl": -51.71,
       "cash_after": 76391.27
+    },
+    {
+      "date": "20261229",
+      "ticker": "ITC.NS",
+      "action": "SELL",
+      "qty": 3,
+      "price": 296.5,
+      "value": 889.5,
+      "cost_breakdown": {
+        "brokerage": 5.0,
+        "stt": 0.8895000000000001,
+        "exchange_tc": 0.02641815,
+        "sebi_charge": 8.895e-05,
+        "dp_charge": 20.0,
+        "gst": 4.504771278
+      },
+      "total_cost": 30.42,
+      "realised_pnl": -55.92,
+      "cash_after": 77250.35
+    },
+    {
+      "date": "20261229",
+      "ticker": "CIEINDIA.NS",
+      "action": "SELL",
+      "qty": 1,
+      "price": 383.6000061035156,
+      "value": 383.6000061035156,
+      "cost_breakdown": {
+        "brokerage": 5.0,
+        "stt": 0.38360000610351563,
+        "exchange_tc": 0.011392920181274415,
+        "sebi_charge": 3.836000061035156e-05,
+        "dp_charge": 20.0,
+        "gst": 4.502057630432739
+      },
+      "total_cost": 29.9,
+      "realised_pnl": -39.1,
+      "cash_after": 77604.05
     }
   ],
   "daily_nav": {
@@ -3520,7 +3558,8 @@
     "20261223": 90194.03,
     "20261224": 89554.18,
     "20261225": 89476.13,
-    "20261226": 89170.47
+    "20261226": 89170.47,
+    "20261229": 89110.15
   },
-  "last_updated": "20261226"
+  "last_updated": "20261229"
 }
