@@ -1,30 +1,30 @@
 {
   "initial_capital": 100000.0,
-  "cash": 77604.04913898131,
+  "cash": 77871.4415004349,
   "peak_value": 100068.63191213323,
   "holdings": {
     "LUPIN.NS": {
       "qty": 1,
       "avg_cost": 2258.2926,
-      "last_price": 2122.800048828125,
+      "last_price": 2110.39990234375,
       "entry_date": "20260820"
     },
     "COALINDIA.NS": {
       "qty": 1,
       "avg_cost": 390.9615,
-      "last_price": 383.0,
+      "last_price": 384.75,
       "entry_date": "20260820"
     },
     "HEROMOTOCO.NS": {
       "qty": 1,
       "avg_cost": 5320.125,
-      "last_price": 5230.0,
+      "last_price": 5250.0,
       "entry_date": "20260820"
     },
     "INDUSTOWER.NS": {
       "qty": 1,
       "avg_cost": 370.0914,
-      "last_price": 362.1499938964844,
+      "last_price": 361.3500061035156,
       "entry_date": "20260820"
     },
     "CHENNPETRO.NS": {
@@ -42,7 +42,7 @@
     "NATCOPHARM.NS": {
       "qty": 1,
       "avg_cost": 861.3444,
-      "last_price": 863.25,
+      "last_price": 865.5499877929688,
       "entry_date": "20260820"
     },
     "COLPAL.NS": {
@@ -52,21 +52,21 @@
       "entry_date": "20260930"
     },
     "ITC.NS": {
-      "qty": 3,
+      "qty": 2,
       "avg_cost": 305.0,
-      "last_price": 296.5,
+      "last_price": 297.20001220703125,
       "entry_date": "20261222"
     },
     "CIEINDIA.NS": {
       "qty": 1,
       "avg_cost": 392.79998779296875,
-      "last_price": 383.6000061035156,
+      "last_price": 383.25,
       "entry_date": "20261222"
     },
     "PETRONET.NS": {
       "qty": 1,
       "avg_cost": 286.2654,
-      "last_price": 339.8999938964844,
+      "last_price": 344.79998779296875,
       "entry_date": "20260902"
     },
     "ZFCVINDIA.NS": {
@@ -102,7 +102,7 @@
     "CCL.NS": {
       "qty": 1,
       "avg_cost": 953.1500244140625,
-      "last_price": 931.9000244140625,
+      "last_price": 946.0499877929688,
       "entry_date": "20261222"
     }
   },
@@ -3482,6 +3482,25 @@
       "total_cost": 29.9,
       "realised_pnl": -39.1,
       "cash_after": 77604.05
+    },
+    {
+      "date": "20261230",
+      "ticker": "ITC.NS",
+      "action": "SELL",
+      "qty": 1,
+      "price": 297.20001220703125,
+      "value": 297.20001220703125,
+      "cost_breakdown": {
+        "brokerage": 5.0,
+        "stt": 0.29720001220703124,
+        "exchange_tc": 0.008826840362548828,
+        "sebi_charge": 2.9720001220703124e-05,
+        "dp_charge": 20.0,
+        "gst": 4.501594180865478
+      },
+      "total_cost": 29.81,
+      "realised_pnl": -37.61,
+      "cash_after": 77871.44
     }
   ],
   "daily_nav": {
@@ -3559,7 +3578,8 @@
     "20261224": 89554.18,
     "20261225": 89476.13,
     "20261226": 89170.47,
-    "20261229": 89110.15
+    "20261229": 89110.15,
+    "20261230": 89111.99
   },
-  "last_updated": "20261229"
+  "last_updated": "20261230"
 }
